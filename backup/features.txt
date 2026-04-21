@@ -1,0 +1,27 @@
+Use this formula for the payslip
+Total Worked Days = Days between Period Start Date and Period End Date
+Daily = Base Salary/Total Worked Days
+Hourly = Daily/8
+Minute = Hourly/60
+Total Earnings = Base Salary + Allowances + Bonuses + Overtimes (Hours) + Incentives
+
+SSS Contribution = Total Earnings * 4%
+Pag-IBIG Contribution = Total Earnings * 4%
+PhilHealth Contribution = Total Earnings * 4%
+GSIS Contribution = Total Earnings * 9%
+
+Withholding Tax:
+20,833 and below = 0
+20,833 to 33,332 = (Total Earnings - 20,833) * 15%
+33,333 to 66,666 = ((Total Earnings - 33,333) * 20%) + 1,875
+66,667 to 166,666 = ((Total Earnings - 66,667) * 25%) + 8,541.80
+166,667 to 666,666 = ((Total Earnings - 166,667) * 30%) + 33,541.80
+666,667 and above = ((Total Earnings - 666,667) * 35%) + 183,541.80
+
+Late Deduction = Total Minutes Late * Minute
+Absences = Total Days Absent * Daily
+Undertime = Total Minutes Undertime * Minute
+
+Total Deductions = SSS Contribution + Pag-IBIG Contribution + PhilHealth Contribution + GSIS Contribution + Withholding Tax + Late Deduction + Absences + Undertime
+
+Total Net Pay = Total Earnings - Total Deductions

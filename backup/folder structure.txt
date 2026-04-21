@@ -1,0 +1,18 @@
+├── admin/
+│   ├── create.php
+│   ├── dashboard.php
+│   ├── employees.php
+│   ├── payslip_list.php
+│   ├── payslip.php
+
+├── employee/
+│   ├── dashboard.php
+│   ├── payslip.php
+
+├── login/
+│   ├── login.php
+│   ├── registration.php
+
+auth_helpers.php
+db_config.php
+setup_admin.php
